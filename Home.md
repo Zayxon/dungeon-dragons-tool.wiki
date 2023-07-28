@@ -10,11 +10,11 @@
 D&D Simple Tool is running on **Zayxon Engine** written in **Java programming language**.
 ## 2.1. Class Diagram
 #### All classes methods overview
-![diagram_all_classes_methods](uploads/93b9a3887bd08da35053b5bac600eb88/diagram_all_classes_methods.png)
+![diagram_all_classes_methods](https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/0e31c004-65d5-4842-a7fd-80cd3f37a05c)
 #### Model Diagram
-![diagram_dependencies1](uploads/48561e2c903b8a101d114bb9d03becb9/diagram_dependencies1.png)
+![diagram_dependencies1](https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/11dff478-db83-4632-809c-a7a926367eda)
 #### View + Controller Diagram
-![diagram_dependencies2](uploads/0ed3f541ef64486e19b7ace628d111ff/diagram_dependencies2.png)
+![diagram_dependencies2](https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/91f03dbd-a911-4839-b250-dc1f06aac65f)
 ## 2.2. Application states
 - [Start Window](Start-Window)
 - [Map Creator](Map-Creator)
