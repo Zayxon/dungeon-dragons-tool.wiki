@@ -1,0 +1,10 @@
+First window opened after launching D&D Simple Tool.
+### 1.1. Functions
+#### Buttons
+- _Create Map_ - Opens a Map Create Tool window to let user make his own map. More on [Map Creator](Map-Creator).
+- _Create Game_ - Opens a new window to let user set parameters of the game. More on [Game](Game).
+- _Load Game_ - Opens a window to let user choose among saved games and continue their adventure. More on [Game](Game).
+- _Exit Game_ - Opens a dialog window to ask the user if he/she really wants to exit the game.
+### 1.2. Interface
+![startWindow](uploads/db40bb45e84497f2744ac41923911e49/startWindow.PNG)
+![closeGameWindow](uploads/fc4969c0530e2f3ca22bcfed77f41086/closeGameWindow.PNG)
