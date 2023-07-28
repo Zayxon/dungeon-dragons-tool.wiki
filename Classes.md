@@ -1,21 +1,21 @@
 Defines a specialization of the player. There are 8 different classes. By default, each class has the same stats to not affect the story prepared by the narrator. However, the stats can be changed in code.
 ## Warrior
-![warr_icon_wow](uploads/d0d136de4790603a4e470f5221ec7f1e/warr_icon_wow.png)
+![warr_icon_wow](https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/ff517148-a9c5-4af1-9934-2f75c251e0c3)
 ## Hunter
-![hunter_icon_wow](uploads/5ba0410dddab3528d94f6cc7f5b14892/hunter_icon_wow.png)
+![hunter_icon_wow](https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/cf7c1f1e-22f6-4f5e-b398-ae1c7bf73fe6)
 ## Mage
-![mage_icon_wow](uploads/22bf438bbc9edcc53884f692cf9b5e87/mage_icon_wow.png)
+![mage_icon_wow](https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/e0689e0b-c080-48c1-a62a-311d27f541b6)
 ## Shaman
-![shaman_icon_wow](uploads/ed9d34ba60d976d2a941581e8fab58b2/shaman_icon_wow.png)
+![shaman_icon_wow](https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/49540134-e25d-4d20-9417-3862bef765c5)
 ## Druid
-![druid_icon_wow](uploads/e315d6ccca44ab3e474d43e5672541f1/druid_icon_wow.png)
+![druid_icon_wow](https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/a137931c-de06-4d5d-8094-ef9b1570de6f)
 ## Paladin
-![paladin_icon_wow](uploads/f92de07bba115d837c43caa0b961ef30/paladin_icon_wow.png)
+![paladin_icon_wow](https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/a157e28b-c3d2-4b1c-a500-caea5962f70f)
 ## Priest
-![priest_icon_wow](uploads/89eb8ad1c312aeff9189899f02e6d8df/priest_icon_wow.png)
+![priest_icon_wow](https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/9134430e-e7c4-4dd1-bf00-330b3e68bdd8)
 ## Rogue
-![rogue_icon_wow](uploads/998200ea2f4fa8896ac80449ab5c3bac/rogue_icon_wow.png)
+![rogue_icon_wow](https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/71aac5d6-528b-4ef1-9976-860e70a1ca20)
 ## Warlock
-![warlock_icon_wow](uploads/ffb9c6fc2bce7c6f36635f2ec11a1c7a/warlock_icon_wow.png)
+![warlock_icon_wow](https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/0e6d0762-2d27-45cb-9704-4078dfb0a119)
 ## Death Knight
-![death_knight_icon_wow](uploads/17315741b170934c94493a497772887a/death_knight_icon_wow.png)
+![death_knight_icon_wow](https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/2fc92287-119e-487a-bf44-809511ec9c33)
