@@ -1,10 +1,15 @@
 Simple tool for creating the gamemap, which can be used as game board with different terrain, monsters and other encounters.
 # Interface
 - **Tile** selected in Map Creator
+
 <img width="960" alt="map3" src="https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/ef119eef-0be1-4268-8440-e0a50fadec7f">
+
 - **Enemy** selected in Map Creator
+
 <img width="960" alt="map1" src="https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/be903e5b-6403-4802-ac03-88712d386fc9">
+
 - **Chest** selected in Map Creator
+
 <img width="960" alt="map2" src="https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/61c32f8f-63a5-458d-b2e0-7c633c9393df">
 ### Main Panel
 Shows the hex grid, where various elements can be added.
