@@ -62,7 +62,6 @@ Panel showing objects which can be added to the hex grid. Objects are stored in 
 ![water1](https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/0e9ec6af-330a-4330-9168-81606b61c2a1)
 ![bush1](https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/22849b47-c3a8-4b56-bcce-91b13aeb5952)
 ![grass](https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/d0ff90af-1a27-48c9-9f27-ca56ed0143ff)
-<img width="960" alt="map3" src="https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/4342974b-0b18-4f15-8954-58a761f00280">
 ![mountain](https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/d417e86b-b3d4-40ec-97f0-39d263c29fb3)
 ![sand1](https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/3903c95f-2443-41f2-82e5-b68480ae1411)
 ![snow1](https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/d8056dc5-5923-45aa-b008-13e8c3757113)
