@@ -10,6 +10,7 @@ Simple tool for creating the gamemap, which can be used as game board with diffe
 - **Chest** selected in Map Creator
 <img width="960" alt="map2" src="https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/61c32f8f-63a5-458d-b2e0-7c633c9393df">
 
+
 ### Main Panel
 Shows the hex grid, where various elements can be added.
 ### Right Panel
