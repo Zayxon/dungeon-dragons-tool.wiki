@@ -7,8 +7,8 @@ Each enemy has predefined stats (HP, Damage, Resist)
  - Beasts
    - _Bear_
    - _Wolf_
-
 and many more...
+
 ![wolf](https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/c46316ad-7f31-4dc3-be4c-49ea2dd9cc86)
 ![bandit_sq1](https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/e9f1043a-a741-4d68-8966-c10a690e26b6)
 ![bandit_sq2](https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/15a6521e-724a-4b11-b92c-d2fadbabca58)
