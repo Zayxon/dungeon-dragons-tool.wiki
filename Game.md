@@ -10,6 +10,7 @@
 - **Start game** - Creates game with given parameters. Opens the Game Window.
 # Load an existing game
 Select the gamesave user wants to load with left click.
+
 <img width="315" alt="savedGames" src="https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/59cd4215-5690-4287-915d-c84ec1436d55">
 
 - **Load Game** - Loads the game. Opens the Game Window.
@@ -18,6 +19,7 @@ Select the gamesave user wants to load with left click.
 Game rules are set by the user (dungeon master). He tells the story so he decides the way the game will be played. Application just provides user with several features, which makes the game easier to follow for other players.
 ## Interface
 <img width="960" alt="game1" src="https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/38ef9220-6bdd-4b0b-bb7c-3800caa28b4f">
+
 ### 1. Main Panel
 Shows the hex grid map with terrain, objects and enemies.
 ### 2. Right Panel
