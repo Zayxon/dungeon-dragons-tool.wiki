@@ -2,6 +2,7 @@ Players can equip these items to increase their stats. Each item has its own uni
 ## 1. Equip window in game
 #### Equip window is opened in game by clicking the _Equip_ button within the _Player Panel_.
 <img width="200" alt="equip" src="https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/7c75767b-da7c-449d-98f8-68960015181c">
+
 - _Helmet slot_ - shows equipped helmet.
 - _Chest slot_ - shows equipped chest.
 - _Leggins slot_ - shows equipped leggins.
@@ -35,20 +36,23 @@ and many more...
 
 ## 3. Armor
 Helmets, Hands, Leggings, Chests, Boots.
-![boots_01](uploads/f62c88a0aba63df91a58812aa35900c2/boots_01.jpg)
-![boots_04](uploads/0044861c051f31ab62f1e9698b4e6621/boots_04.jpg)
-![boots_09](uploads/e29e118a24ae7804df871efa39f36677/boots_09.jpg)
-![boots_010](uploads/bfa8b1c2b213b6884c5a9f351391f26e/boots_010.jpg)
-![chest_01](uploads/4b8e361533f7fa83637b6cfe97c56017/chest_01.jpg)
-![chest_04](uploads/c331e431d4a21fce33d4d001ecdb3639/chest_04.jpg)
-![chest_07](uploads/17834baabec1e230d3c6a7db1f21e635/chest_07.jpg)
-![hands_01](uploads/49be00e54b506d541a101a47a1e8e2a6/hands_01.jpg)
-![hands_02](uploads/5966cfd3dbc35a2df0ed02f8bdc22c01/hands_02.jpg)
-![hands_08](uploads/1e99d03375f046cecaedf8d14021bfc8/hands_08.jpg)
-![helmet_01](uploads/5ac71a2a075cc49548eb381fdeb7c055/helmet_01.jpg)
-![helmet_04](uploads/000e4504d8304a1bf9acf99631c48de1/helmet_04.jpg)
-![helmet_05](uploads/8cf36c2c7fcdff80add9b97ff68bfe4f/helmet_05.jpg)
-![legs_02](uploads/168a910585ed21be77746f0256336e6f/legs_02.jpg)
-![legs_07](uploads/75f28b3f888f2d54b23273ca07d35c45/legs_07.jpg)
-![legs_09](uploads/73cbd5f94da2cd11efa5ab2f4b447b3b/legs_09.jpg)
-![legs_010](uploads/dfb832d5a439a80c2bad435c25f2c475/legs_010.jpg) and many more...
+
+![helmet_05](https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/1b6bb5c9-9b2f-4bf8-a746-788e18e4ee10)
+![legs_02](https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/8fb0bb93-7e95-4122-b49d-30df719d03be)
+![legs_07](https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/5f85d60f-e813-4d35-a098-b247eb606b03)
+![legs_09](https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/ef65daf4-b893-4ec5-baa6-901d76369a3c)
+![legs_010](https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/dec3cabc-591b-42b0-91ab-10b4c113da0d)
+![boots_01](https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/fd828e0a-c190-4269-8b8c-6df280989829)
+![boots_04](https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/3cc24176-5c79-4204-abb9-df56e5bd5e06)
+![boots_09](https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/a9ad775b-3736-4853-86e0-c561ecbe6861)
+![boots_010](https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/d93862f3-f488-4be7-9936-ac8a55acaf57)
+![chest_01](https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/8311358f-6e3f-4f17-96f1-c9f3db8fa77c)
+![chest_04](https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/ea4497dd-0136-4e32-a3ca-bfdedbf00e62)
+![chest_07](https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/b97afa18-c4c4-4ec7-b276-70168fb7e0b9)
+![hands_01](https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/e6a2e7b4-7b95-449d-aa29-7efdddb95518)
+![hands_02](https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/3a57ac19-80ad-424b-bd2a-8a572633bd3d)
+![hands_08](https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/02f825d7-12b1-496a-95f7-ea8a2796e73c)
+![helmet_01](https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/af112b18-2ef1-448c-a540-80522783ae0e)
+![helmet_04](https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/e70ca391-8ea1-4953-83ae-7405fcfeee09)
+
+and many more...
