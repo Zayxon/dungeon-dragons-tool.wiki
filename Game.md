@@ -1,5 +1,6 @@
 # Create a new game
 <img width="283" alt="createGameWindow" src="https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/c9c279c3-3b1e-4964-9ab5-81d848b5e577">
+
 - **Added players** - ListView showing players which has been added to this current game.
 - **Add** - Button to add players to the game. Each player has a name and a class.
 - **Icon** - Circle showing the icon of currently selected class.
@@ -10,6 +11,7 @@
 # Load an existing game
 Select the gamesave user wants to load with left click.
 <img width="315" alt="savedGames" src="https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/59cd4215-5690-4287-915d-c84ec1436d55">
+
 - **Load Game** - Loads the game. Opens the Game Window.
 # Playing the Game
 ## Game rules
