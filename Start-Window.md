@@ -6,5 +6,7 @@ First window opened after launching D&D Simple Tool.
 - _Load Game_ - Opens a window to let user choose among saved games and continue their adventure. More on [Game](Game).
 - _Exit Game_ - Opens a dialog window to ask the user if he/she really wants to exit the game.
 ### 1.2. Interface
-![startWindow](uploads/db40bb45e84497f2744ac41923911e49/startWindow.PNG)
+![startWindow]<img width="300" alt="startWindow" src="https://github.com/Zayxon/dungeon-dragons-tool/assets/73251134/5a9d7c39-a8b4-489d-8931-53e5bfa5c220">
 ![closeGameWindow](uploads/fc4969c0530e2f3ca22bcfed77f41086/closeGameWindow.PNG)
+
+
